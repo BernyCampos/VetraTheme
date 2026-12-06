@@ -23,7 +23,7 @@ assert manifest['panel_version'] == '1.0.0-rc.5', 'This release targets Pelican 
 assert (ROOT / 'dist/vetra.css').is_file(), 'Run npm run build first'
 version = manifest['version']
 assert re.fullmatch(r'\d+\.\d+\.\d+(?:-[a-zA-Z0-9.-]+)?', version)
-assert manifest['update_url'] == 'https://hub.pelican.dev/plugins/vetra-theme/update.json'
+assert manifest['update_url'] == 'https://pelican.dev/plugins/vetra-theme/update.json'
 
 output = ROOT / 'build'
 output.mkdir(exist_ok=True)
