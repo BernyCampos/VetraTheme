@@ -16,7 +16,7 @@ test('Pelican manifest, namespace and panels', () => {
     assert.ok(!('composer_packages' in manifest));
     assert.match(read('src/VetraThemePlugin.php'), /namespace Vetra\\Theme;/);
     assert.ok(!('meta' in manifest));
-    assert.equal(manifest.update_url, 'https://hub.pelican.dev/plugins/vetra-theme/update.json');
+    assert.equal(manifest.update_url, 'https://pelican.dev/plugins/vetra-theme/update.json');
 });
 test('Native theme selector keeps styles and render hooks scoped to active Vetra', () => {
     const php = read('src/VetraThemePlugin.php');
