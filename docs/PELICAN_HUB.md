@@ -43,7 +43,7 @@ Import `vetra-theme-1.1.2.zip` from **Administration → Plugins**, wait for the
 
 ## Privacy and security
 
-The plugin package has no telemetry, analytics, hidden remote calls, direct SQL, migrations, or obfuscated code. Uploads, paths, Markdown, colors, and numeric settings are validated. The only declared update endpoint is the configured Pelican Hub feed at `https://hub.pelican.dev/plugins/vetra-theme/update.json`.
+The plugin package has no telemetry, analytics, hidden remote calls, direct SQL, migrations, or obfuscated code. Uploads, paths, Markdown, colors, and numeric settings are validated. The only declared update endpoint is the configured Pelican Hub feed at `https://pelican.dev/plugins/vetra-theme/update.json`.
 
 ## Suggested screenshot order
 
