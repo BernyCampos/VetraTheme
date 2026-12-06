@@ -43,7 +43,7 @@ Build twice and compare the installable SHA-256 value. The packaging script fixe
 `plugin.json` declares the configured Pelican Hub endpoint:
 
 ```text
-https://hub.pelican.dev/plugins/vetra-theme/update.json
+https://pelican.dev/plugins/vetra-theme/update.json
 ```
 
 The repository release artifact `update.json` maps the exact Pelican version to the release download and SHA-256 checksum. It is generated for release verification; Pelican uses the manifest endpoint declared by the plugin.
