@@ -1,6 +1,8 @@
 name: Publish Vetra Theme v1.1.2
 
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -65,7 +67,7 @@ jobs:
           Vetra Theme v1.1.2 supports **Pelican Panel v1.0.0-rc.5** and its native theme switcher.
 
           ### Changes
-          - Adjust strict `panel_version` compatibility from rc.3 to rc.5; Pelican compares prerelease versions exactly by default.
+          - Adjust strict `panel_version` compatibility from rc.4 to rc.5; Pelican compares prerelease versions exactly by default.
           - Verify the unchanged official `App\\Contracts\\Plugins\\HasTheme` interface, active-theme CSS/colors/hooks and native Vite integration.
           - Preserve the same Vetra glass design, 29 colors, saved appearance preferences, backgrounds, notices and native server interfaces.
           - Do not patch the Pelican core or introduce migrations, permission changes or new dependencies.
