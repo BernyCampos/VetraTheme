@@ -43,7 +43,7 @@ Build twice and compare the installable SHA-256 value. The packaging script fixe
 `plugin.json` declares the configured Pelican Hub endpoint:
 
 ```text
-https://hub.pelican.dev/plugins/vetra-theme/update.json
+https://pelican.dev/plugins/vetra-theme/update.json
 ```
 
 The repository release artifact `update.json` maps the exact Pelican version to the release download and SHA-256 checksum. It is generated for release verification; Pelican uses the manifest endpoint declared by the plugin.
@@ -71,6 +71,16 @@ Publication requirements can change. Recheck the [Pelican plugin documentation](
 - [ ] All five screenshots match the current Vetra Theme name.
 - [ ] GitHub Actions green on the submitted commit.
 - [ ] Hub submission points to the new commit.
+
+## Vetra Theme v1.1.2 — Pelican rc.5 (6 December 2026)
+
+**Pelican Panel:** `1.0.0-rc.5` exactly; plugin API 1; panels `admin`, `app`, `server`.
+
+The upstream HasTheme, HasPluginSettings, ThemeService and EnvironmentWriterTrait sources match rc.4 exactly. Existing native active-theme hooks, CSS, settings persistence, backgrounds and notices remain unchanged. No core changes or migrations.
+
+Generate `vetra-theme-1.1.2.zip` and `vetra-theme-1.1.2-source.zip` with the repository builder and verify checksums. The v1.1.2 release workflow requires **manual dispatch**. Updating Pelican Hub's hosted update feed is a separate publication step.
+
+**Live rc.5 tests still pending:** signed-in devices and Filament 2FA, schedule picker, asynchronous file list, Monaco light/dark mode, mobile console touch scrolling, node-restricted admins, server permissions, theme switching, background uploads and install/update/uninstall. Prior screenshots are not rc.5 verification. Keep Vetra v1.1.1 for rc.4 and v1.1.0 for rc.3.
 
 ## Vetra Theme v1.1.1 — Pelican rc.4
 

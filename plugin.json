@@ -2,17 +2,17 @@
   "id": "vetra-theme",
   "name": "Vetra Theme",
   "author": "BernyC",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Ambient glass theme with readable native console, files and administration.",
   "category": "theme",
   "namespace": "Vetra\\Theme",
   "class": "VetraThemePlugin",
-  "update_url": "https://hub.pelican.dev/plugins/vetra-theme/update.json",
+  "update_url": "https://pelican.dev/plugins/vetra-theme/update.json",
   "panels": [
     "admin",
     "app",
     "server"
   ],
-  "panel_version": "1.0.0-rc.4",
+  "panel_version": "1.0.0-rc.5",
   "api_version": 1
 }
