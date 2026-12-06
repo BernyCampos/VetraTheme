@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.2 — Pelican Panel v1.0.0-rc.5 compatibility
+
+- Target rc.5 exactly; bump version, Node lockfile, tests, docs and release artifacts.
+- Verify upstream rc.4/rc.5 HasTheme, HasPluginSettings, ThemeService and EnvironmentWriterTrait sources are identical.
+- Preserve Vetra CSS, native Filament, selected-theme hooks, persisted backgrounds/notices, and authorization. No core patches or migrations.
+- Add a manual-only release workflow; live rc.5 admin/app/server testing remains pending.
+
+
 ## 1.1.1 — Pelican Panel v1.0.0-rc.4 compatibility
 
 - Declare strict compatibility with Pelican Panel `1.0.0-rc.4` (released 19 November 2026); rc.3-only plugins become incompatible under Pelican's exact version matching.
