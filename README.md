@@ -1,6 +1,6 @@
 # Vetra Theme
 
-A switchable glass theme for **Pelican Panel 1.0.0-rc.5**, packaged as a plugin with category `theme` and API version 1. Vetra integrates with Pelican's native theme picker.
+A switchable glass theme for **Pelican Panel ^1.0.0**, packaged as a plugin with category `theme` and API version 1. Vetra integrates with Pelican's native theme picker.
 
 Vetra Theme adds ambient lighting, translucent surfaces, and persistent appearance controls without replacing Filament's foundational CSS, modifying Pelican core, or recreating operational features. Console access, files, metrics, permissions, and power actions remain native Pelican features.
 
@@ -40,16 +40,16 @@ See the [screenshot guide](docs/SCREENSHOTS.md) for the purpose and limits of ea
 
 ## Requirements
 
-- Pelican Panel `1.0.0-rc.5`.
+- Pelican Panel `^1.0.0`.
 - PHP `8.4` or the version required by that Pelican release.
 - Pelican queue worker running while installing or updating plugins.
 - A browser with modern CSS support.
 
-Compatibility is pinned to Pelican rc.5 because its plugin version constraint is strict. v1.1.1 remains available for rc.4, v1.1.0 for rc.3, and v1.0.1 for rc.2. The official theme contract is unchanged in rc.5, but full live-panel installation and visual verification remain pending. Read [COMPATIBILITY.md](docs/COMPATIBILITY.md) before trying another version.
+Compatibility allows stable Pelican 1.x releases below 2.0.0. v1.1.2 remains available for rc.5, v1.1.1 for rc.4, v1.1.0 for rc.3, and v1.0.1 for rc.2. The official theme contract is unchanged in 1.0.0, but full live-panel installation and visual verification remain pending. Read [COMPATIBILITY.md](docs/COMPATIBILITY.md) before trying another version.
 
 ## Installation
 
-1. Download `vetra-theme-1.1.2.zip` from the release assets.
+1. Download `vetra-theme-1.1.3.zip` from the release assets.
 2. Open **Administration → Plugins → Import**.
 3. Import the ZIP and wait for the queue job to finish.
 4. Install and enable Vetra Theme.
@@ -110,8 +110,8 @@ CI validates the manifest, compiled assets, PHP syntax, security-focused appeara
 
 The packaging script creates:
 
-- `build/vetra-theme-1.1.2.zip` — installable plugin.
-- `build/vetra-theme-1.1.2-source.zip` — source, tests, and workflow.
+- `build/vetra-theme-1.1.3.zip` — installable plugin.
+- `build/vetra-theme-1.1.3-source.zip` — source, tests, and workflow.
 - `build/SHA256SUMS` — release checksums.
 - `build/update.json` — update feed when `--repository` is provided.
 
@@ -122,6 +122,6 @@ The installable ZIP contains one `vetra-theme/` root, `plugin.json` without `met
 [GNU General Public License v3.0 only](LICENSE). Copyright © 2026 Berny Campos.
 
 
-## Pelican rc.5 validation
+## Pelican 1.0.0 validation
 
-The upstream theme and settings APIs remain unchanged from rc.4. This compatibility update awaits live rc.5 testing of signed-in devices, Filament 2FA, schedules, async file listing, Monaco appearance, mobile console scrolling, restricted roles, server controls, theme selection and background persistence. Use v1.1.1 on rc.4.
+The upstream theme and settings APIs remain unchanged from rc.5. This compatibility update awaits live 1.0.0 testing of signed-in devices, Filament 2FA, schedules, async file listing, Monaco appearance, mobile console scrolling, restricted roles, server controls, theme selection and background persistence. Use v1.1.1 on rc.4.

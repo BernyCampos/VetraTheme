@@ -9,8 +9,8 @@ test('Pelican manifest, namespace and panels', () => {
     assert.equal(manifest.name, 'Vetra Theme');
     assert.equal(manifest.category, 'theme');
     assert.equal(manifest.api_version, 1);
-    assert.equal(manifest.version, '1.1.2');
-    assert.equal(manifest.panel_version, '1.0.0-rc.5');
+    assert.equal(manifest.version, '1.1.3');
+    assert.equal(manifest.panel_version, '^1.0.0');
     assert.deepEqual(manifest.panels, ['admin', 'app', 'server']);
     assert.equal(manifest.version, JSON.parse(read('package.json')).version);
     assert.ok(!('composer_packages' in manifest));
@@ -40,8 +40,8 @@ test('Native theme selector keeps styles and render hooks scoped to active Vetra
 });
 
 
-test('rc.5 compatibility remains strict and native selector resource contract unchanged', () => {
-    assert.equal(manifest.panel_version, '1.0.0-rc.5');
+test('1.x compatibility range and native selector resource contract unchanged', () => {
+    assert.equal(manifest.panel_version, '^1.0.0');
     const plugin = read('src/VetraThemePlugin.php');
     assert.match(plugin, /implements Plugin, HasTheme, HasPluginSettings/);
     assert.match(plugin, /plugins\/vetra-theme\/resources\/css\/vetra\.css/);
