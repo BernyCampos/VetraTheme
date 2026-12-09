@@ -1,8 +1,6 @@
 name: Publish Vetra Theme v1.1.1
 
 on:
-    paths:
-      - '.github/workflows/publish-vetra-v1.1.1.yml'
   workflow_dispatch:
 
 permissions:
