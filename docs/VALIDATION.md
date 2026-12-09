@@ -1,4 +1,4 @@
-# Vetra Theme 1.1.2 validation
+# Vetra Theme 1.1.3 validation
 
 ## Automated environment
 
@@ -22,7 +22,7 @@ Automated tests must never run against a production panel.
 | Packaging | Single root, no `meta`, no development dependencies or secrets, deterministic metadata |
 | PHP | Syntax check for `src`, `config`, `lang`, and `tests` |
 
-Full live-panel integration on rc.5 remains pending; the checks below describe automated coverage or staging scripts, not a completed live installation.
+Full live-panel integration on 1.0.0 remains pending; the checks below describe automated coverage or staging scripts, not a completed live installation.
 
 ## Browser scripts available for staging
 
@@ -51,13 +51,13 @@ They require `VETRA_URL`, `VETRA_EMAIL`, `VETRA_PASSWORD`, and optionally `VETRA
 
 ## Pending release verification
 
-- Pelican rc.5 signed-in devices and required 2FA setup.
+- Pelican 1.0.0 signed-in devices and required 2FA setup.
 - Schedule frequency selector, delayed file-manager loading, and Monaco dark/light theme.
 - Mobile console touch scrolling, native server actions, and node-restricted permissions.
 
 - Fresh install, update, disable, uninstall, and safe-mode recovery on a clean staging panel.
 - Full Firefox and Safari review.
-- Pelican versions other than `1.0.0-rc.5`.
+- Future Pelican 1.x releases.
 - Switcher coexistence (another theme, default, forced, none, and per-user selection) on a live staging panel.
 - Broad compatibility matrix with plugins that replace navigation, console, tables, or widgets.
 - External accessibility and security audits.
@@ -67,4 +67,4 @@ They require `VETRA_URL`, `VETRA_EMAIL`, `VETRA_PASSWORD`, and optionally `VETRA
 
 ## Release criterion
 
-Version 1.1.2 targets the exact Pelican version declared in `plugin.json`. Release notes must keep the pending validation items above visible.
+Version 1.1.3 targets the Pelican 1.x range declared in `plugin.json`. Release notes must keep the pending validation items above visible.

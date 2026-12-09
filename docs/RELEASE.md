@@ -72,6 +72,10 @@ Publication requirements can change. Recheck the [Pelican plugin documentation](
 - [ ] GitHub Actions green on the submitted commit.
 - [ ] Hub submission points to the new commit.
 
+## Vetra Theme v1.1.3 — Pelican 1.x
+
+**Panel constraint:** `^1.0.0`; plugin API 1. Generate `vetra-theme-1.1.3.zip` and the source archive; verify checksums and automated tests. The release workflow is manual only. Live 1.0.0 and later minor version verification remains pending. Use v1.1.2 on rc.5. Pelican Hub publication is separate.
+
 ## Vetra Theme v1.1.2 — Pelican rc.5 (6 December 2026)
 
 **Pelican Panel:** `1.0.0-rc.5` exactly; plugin API 1; panels `admin`, `app`, `server`.

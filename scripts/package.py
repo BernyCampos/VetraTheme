@@ -19,7 +19,7 @@ assert manifest['namespace'] == 'Vetra\\Theme' and manifest['class'] == 'VetraTh
 assert manifest['category'] == 'theme' and manifest['api_version'] == 1
 assert 'meta' not in manifest
 assert manifest['version'] == json.loads((ROOT / 'package.json').read_text())['version']
-assert manifest['panel_version'] == '1.0.0-rc.5', 'This release targets Pelican rc.5 exclusively'
+assert manifest['panel_version'] == '^1.0.0', 'This release targets stable Pelican 1.x'
 assert (ROOT / 'dist/vetra.css').is_file(), 'Run npm run build first'
 version = manifest['version']
 assert re.fullmatch(r'\d+\.\d+\.\d+(?:-[a-zA-Z0-9.-]+)?', version)
@@ -61,7 +61,7 @@ with ZipFile(source, 'w', compression=ZIP_DEFLATED, compresslevel=9) as z:
 source_digest = hashlib.sha256(source.read_bytes()).hexdigest()
 (output / 'SHA256SUMS').write_text(f'{digest}  {archive.name}\n{source_digest}  {source.name}\n', encoding='ascii')
 if args.repository:
-    feed = {manifest['panel_version']: {
+    feed = {'1.0.0': {
         'version': version,
         'download_url': f'https://github.com/{args.repository}/releases/download/v{version}/{archive.name}',
         'sha256': digest,

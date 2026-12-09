@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.3 — Pelican Panel 1.x compatibility
+
+- Declare `panel_version: ^1.0.0` and preserve plugin API 1.
+- Keep native theme selection, scoped Vite CSS and stored settings.
+- Official theme and settings contracts are unchanged between rc.5 and 1.0.0. Live panel verification remains pending.
+
 ## 1.1.2 — Pelican Panel v1.0.0-rc.5 compatibility
 
 - Target rc.5 exactly; bump version, Node lockfile, tests, docs and release artifacts.
